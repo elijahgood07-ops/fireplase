@@ -1,0 +1,125 @@
+@use "../base/varieble" as *;
+
+.hero{
+padding-top: 362px;
+padding-bottom: 64px;
+background-image: url(../img/hero-mobile.png);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+@media screen and (min-width:728px){
+padding-top: 491px;
+padding-bottom: 160px;
+background-image: url(../img/hero-tablet.png);
+}
+@media screen and (min-width:1336px){
+padding-top: 492px;
+padding-bottom: 112px;
+background-image: url(../../img/hero-destop.png);
+}
+
+&__title{
+font-weight: 500;
+font-size: 40px;
+line-height: 120%;
+letter-spacing: -0.01em;
+color: var(--color-white);
+width: 335px;
+margin-bottom: 32px;
+
+@media screen and (min-width:728px){
+width: 532px;
+
+}
+@media screen and (min-width:1336px){
+font-size: 56px;
+width: 757px;
+}
+}
+
+&__text{
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+color: var(--color-white);
+margin-bottom: 32px;
+width: 335px;
+
+@media screen and (min-width:728px){
+width: 532;
+
+}
+@media screen and (min-width:1336px){
+font-size: 18px;
+width: 757px;
+}
+}
+
+&__list{
+display: flex;
+flex-direction: column;
+gap: 16px;
+
+@media screen and (min-width:728px){
+flex-direction: row;
+
+}
+}
+&__item:first-child{
+.hero__btn{
+border-bottom: 4px solid var(--color-mojo-dark);
+border-left: 1.50px solid var(--color-mojo-dark);
+border-right: 1.50px solid var(--color-mojo-dark);
+border-top: 1.50px solid var(--color-mojo-dark);
+border-radius: 6px;
+padding: 10px 24px;
+width: 335px;
+height: 41px;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 150%;
+color: var(--color-white);
+background: var(--color-mojo);
+
+@media screen and (min-width:728px){
+width: 203px;
+
+}
+@media screen and (min-width:1336px){
+width: 203px;
+
+}
+}
+}
+
+&__item:last-child{
+.hero__btn{
+border-bottom: 4px solid var(--opacity-white-20);
+border-left: 1.50px solid var(--opacity-white-20);
+border-right: 1.50px solid var(--opacity-white-20);
+border-top: 1.50px solid var(--opacity-white-20);
+border-radius: 6px;
+padding: 10px 24px;
+width: 335px;
+height: 41px;
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-height: 150%;
+color: var(--color-white);  
+background-color: transparent;
+
+@media screen and (min-width:728px){
+width: 203px;
+
+}
+@media screen and (min-width:1336px){
+width: 203px;
+
+}
+}
+
+}
+}

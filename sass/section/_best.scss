@@ -1,0 +1,75 @@
+@use "../base/varieble" as *;
+
+.best{
+padding-top: 32px;
+padding-bottom: 32px;
+background-image: url(../img/background-expert.png);
+
+&__title{
+font-weight: 500;
+font-size: 36px;
+width: 500px;
+line-height: 120%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+margin-bottom: 82px;
+
+@media screen and (min-width:1336px){
+font-weight: 500;
+font-size: 48px;
+line-height: 120%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+
+}
+}
+
+&__list{
+display: flex;
+flex-direction: column;
+gap: 32px;
+
+
+
+@media screen and (min-width:728px){
+flex-direction: row;
+flex-wrap: wrap;
+align-items: center;
+justify-content: center;
+}
+@media screen and (min-width:1336px){
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+}
+}
+
+&__heading{
+font-weight: 500;
+font-size: 24px;
+line-height: 130%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+margin-bottom: 24px;
+
+@media screen and (min-width:1336px){
+font-weight: 500;
+font-size: 32px;
+line-height: 130%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+
+}
+}
+
+&__text{
+font-weight: 400;
+font-size: 14px;
+width: 340px;
+height: 258px;
+line-height: 150%;
+color: var(--color-scheme-1-text);
+
+}
+}
+

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/main.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a class="header__logo" href="./index.html"
+          ><img class="header__image" src="./img/logo.png" alt="logo"
+        /></a>
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__item">
+              <a href="" class="header__link">Про нас</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Переваги</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Каталог</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Відгуки</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Галерея</a>
+            </li>
+            <li class="header__item">
+              <a href="" class="header__link">Контакти</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="header__btn" type="button">
+          <img class="header__img" src="./img/menu.png" alt="menu" />
+        </button>
+        <button class="header__button" type="button">Замовити</button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          
+          <h1 class="hero__title">Відчуйте неперевершене тепло та стиль</h1>
+          <p class="hero__text">
+            Наші печі та каміни створені для вашого комфорту. Вони поєднують
+            елегантний дизайн з високою ефективністю.
+          </p>
+          <ul class="hero__list">
+            <li class="hero__item"><button class="hero__btn" type="button">Замовити</button></li>
+            <li class="hero__item"><button class="hero__btn" type="button">Детальніше</button></li>
+          </ul>
+        </div>
+      </section>
+      <section class="expert">
+        <div class="container">
+          <picture>
+            <source srcset="./img/destop/fireplace-destop@1x.jpg 1x, ./img/destop/fireplace-destop@2x.jpg 2x" media="(min-width:1336px)">
+            <source srcset="./img/tablet/fireplace-tablet@1x.jpg 1x, ./img/tablet/fireplace-tablet@2x.jpg 2x" media="(min-width:728px)">
+            <source srcset="./img/mobile/fireplace-mobile@1x.jpg 1x, ./img/mobile/fireplace-mobile@2x.jpg 2x" media="(max-width:727px)">
+
+          <img src="./img/destop/fireplace-destop@1x.jpg" alt="">
+          </picture>
+          <div class="expert__wrap">
+            <h2 class="expert__title">Відчуйте неперевершене тепло та стиль</h2>
+            <p class="expert__text">Наші печі та каміни створені для вашого комфорту. Вони поєднують елегантний дизайн з високою ефективністю.</p>
+          </div>
+        </div>
+      </section>
+      <section class="best">
+        <div class="container">
+          <h2 class="best__title">Найкращі каміни та печі на ринку</h2>
+          <ul class="best__list">
+            <li class="best__item">
+            <img class="best__img" src="" alt="">
+            <h2 class="best__heading">Досвід та Майстерність</h2>
+            <p class="best__text">Наші фахівці – це досвідчені майстри своєї справи. Кожен етап, від вибору до монтажу, виконується з ювелірною точністю та глибоким розумінням нюансів. Ми постійно вдосконалюємо знання, пропонуючи лише найкращі рішення.</p>
+            </li>
+            <li class="best__item">
+             <img class="best__img" src="" alt="">
+            <h2 class="best__heading">Широкий Асортимент</h2>
+            <p class="best__text">У нас ви знайдете ідеальне рішення для будь-якого інтер'єру та бюджету: сучасні печі, класичні каміни, енергоефективні моделі та всі необхідні аксесуари. Ми ретельно відбираємо постачальників, гарантуючи якість кожного продукту.</p>
+            </li>
+            <li class="best__item">
+             <img class="best__img" src="" alt="">
+            <h2 class="best__heading">Комплексний Сервіс</h2>
+            <p class="best__text">Ми пропонуємо повний спектр послуг: професійна консультація, індивідуальний підхід, кваліфікований та безпечний монтаж, а також гарантійне й післягарантійне обслуговування. "Майстерня Печей" – це ваш надійний партнер.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
