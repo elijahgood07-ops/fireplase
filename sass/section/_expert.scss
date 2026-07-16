@@ -3,7 +3,13 @@
 .expert{
 padding-top: 32px;
 padding-bottom: 27px;
-background-image: url(../img/background-expert.png);
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-image: linear-gradient(rgba(0, 0, 0, 0.652),rgba(0, 0, 0, 0.668)),url(../../img/background-expert.png);
+
+
+
 
 @media screen and (min-width:728px){
   padding-bottom: 32px;
@@ -16,9 +22,19 @@ background-image: url(../img/background-expert.png);
 
 }
 
+& .container{
+@media screen and (min-width:728px){
+  display: flex;
+  align-items: center;
+
+
+}
+
+}
+
 &__img{
 border-radius: 16px;
-width: 335px;
+width: 400px;
 height: 485px;
 
 @media screen and (min-width:728px){
@@ -38,6 +54,16 @@ font-size: 36px;
 line-height: 120%;
 letter-spacing: -0.01em;
 color: var(--color-scheme-1-text);
+margin-left: 20px;
+margin-bottom: 20px;
+margin-top: 20px;
+
+
+@media screen and (min-width:728px){
+width: 360px;
+margin-bottom: 20px;
+margin-top: 0;
+}
 
 @media screen and (min-width:1336px){
 font-family: var(--second-family);
@@ -46,6 +72,7 @@ font-size: 48px;
 line-height: 120%;
 letter-spacing: -0.01em;
 color: var(--color-scheme-1-text);
+width: 600px;
 }
 }
 
@@ -55,6 +82,13 @@ font-weight: 400;
 font-size: 16px;
 line-height: 150%;
 color: var(--color-scheme-1-text);
+margin-left: 20px;
+
+@media screen and (min-width:728px){
+width: 360px;
+
+
+}
 
 @media screen and (min-width:1336px){
 font-family: var(--font-family);
@@ -62,6 +96,7 @@ font-weight: 400;
 font-size: 18px;
 line-height: 150%;
 color: var(--color-scheme-1-text);
+width: 620px;
 }
 }
 }

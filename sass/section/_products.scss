@@ -1,1 +1,51 @@
 @use "../base/varieble" as *;
+
+.product{
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background-color: #241E1E;
+
+ @media screen and (min-width:1336px){
+padding-top: 48px;
+padding-bottom: 48px;
+}
+
+&__title{
+font-weight: 500;
+font-size: 36px;
+line-height: 120%;
+letter-spacing: -0.01em;
+text-align: center;
+color: var(--color-scheme-1-text);
+margin-bottom: 24px;
+
+ @media screen and (min-width:1336px){
+font-size: 48px;
+}
+}
+
+&__list{
+    display: grid;
+    gap: 24px;
+    position: relative;
+
+ @media screen and (min-width:728px){
+grid-template-columns: repeat(2,1fr);
+}
+}
+
+&__item{
+    &:nth-child(3){
+        @media screen and (min-width:728px){
+grid-column: 2;
+grid-row: 1;
+background-color: red;
+}
+}
+&:nth-child(3) .product__img{
+  @media  screen and (min-width:728px){
+  position: absolute;
+  }
+}
+}
+}

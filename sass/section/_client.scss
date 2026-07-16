@@ -1,1 +1,100 @@
 @use "../base/varieble" as *;
+
+.client{
+padding-top: 32px;
+padding-bottom: 32px;
+background-color: #241E1E;
+
+@media screen and (min-width:1336px){
+padding-top: 48px;
+padding-bottom: 48px;
+}
+
+&__title{
+font-weight: 500;
+font-size: 36px;
+line-height: 120%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+margin-bottom: 80px;
+
+@media screen and (min-width:1336px){
+font-size: 48px;
+width: 400px;
+}
+}
+
+&__box{
+display: flex;
+margin-bottom: 32px;
+}
+
+&__img{
+    width: 20px;
+    height: 19px;
+}
+
+&__list{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    
+@media screen and (min-width:728px){
+flex-direction: row;
+gap: 24px;
+}
+}
+
+&__item{
+    padding-right: 48px;
+}
+
+&__text{
+font-weight: 400;
+font-size: 16px;
+line-height: 150%;
+color: var(--color-scheme-1-text);
+margin-bottom: 32px;
+
+@media screen and (min-width:728px){
+font-size: 18px;
+}
+}
+
+&__paragrf{
+font-weight: 600;
+font-size: 14px;
+line-height: 150%;
+color: var(--color-scheme-1-text);
+
+@media screen and (min-width:1336px){
+font-size: 16px;
+}
+}
+
+&__wrap{
+display: flex;
+gap: 16px;
+margin-top: 48px;
+
+@media screen and (min-width:728px){
+justify-content: flex-end;
+}
+}
+
+&__img{
+
+}
+
+&__btn{
+border: 1px solid var(--opacity-neutral-darkest-15);
+border-radius: 4px;
+padding: 12px;
+width: 48px;
+height: 48px;
+background: var(--color-scheme-1-foreground);
+&:last-child{
+    transform: rotate(180deg);
+}
+}
+}
