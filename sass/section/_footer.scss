@@ -1,1 +1,79 @@
 @use "../base/varieble" as *;
+
+.footer{
+    background-color: #241e1e;
+padding-top: 48px;
+padding-bottom: 24px;
+
+&__wrap{
+        @media screen and (min-width:1336px){
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+}
+
+&__logo{
+    margin-bottom: 32px;
+    display: block;
+}
+
+&__image{
+    width: 270px;
+    height: 80px;
+    margin: auto;
+    
+}
+
+&__list{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    text-align: center;
+    margin-bottom: 32px;
+
+    @media screen and (min-width:728px){
+flex-direction: row;
+justify-content: center;
+}
+    
+}
+
+&__link{
+font-weight: 600;
+font-size: 16px;
+line-height: 150%;
+color: var(--color-scheme-1-text);
+}
+
+&__items{
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+&__pic{
+    width: 32px;
+    height: 32px;
+}
+
+&__box{
+    padding-top: 32px;
+    padding-bottom: 48px;
+    border-top: 1px solid var(--color-scheme-1-border);
+    text-align: center;
+
+    @media screen and (min-width:728px){
+        padding-top: 24px;
+        padding-bottom: 32px;
+}
+}
+&__text{
+
+font-weight: 400;
+font-size: 12px;
+line-height: 150%;
+color: var(--color-scheme-1-text);
+}
+}

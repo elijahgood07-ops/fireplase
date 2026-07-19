@@ -1,1 +1,92 @@
 @use "../base/varieble" as *;
+.contact{
+background-color: #241e1e;
+padding-top: 32px;
+padding-bottom: 32px;
+
+  @media screen and (min-width: 1336px) {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  & .container{
+    @media screen and (min-width: 1336px) {
+      display: flex;
+      gap: 80px;
+  }
+  }
+
+  &__title{
+font-weight: 500;
+font-size: 36px;
+line-height: 120%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+margin-bottom: 80px;
+
+  @media screen and (min-width: 1336px) {
+    font-size: 48px;
+  }
+  }
+
+ &__list{
+  @media screen and (min-width: 728px) {
+  display: flex;
+ justify-content: space-between;
+  }
+    @media screen and (min-width: 1336px) {
+flex-direction: column;
+gap: 40px;
+  }
+ }
+
+ &__item{
+   @media screen and (min-width: 728px) {
+    width: 208px;
+    margin-bottom: 24px;
+  }
+     @media screen and (min-width: 1336px) {
+    width: 400px;
+  }
+ }
+
+
+ &__img{
+    width: 32px;
+    height: 32px;
+    margin-bottom: 16px;
+    margin-top: 40px;
+
+       @media screen and (min-width: 728px) {
+        margin-top: 0;
+  }
+ }
+
+ &__text{
+font-weight: 500;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: -0.01em;
+color: var(--color-scheme-1-text);
+margin-bottom: 8px;
+
+  @media screen and (min-width: 1336px) {
+    font-size: 20px;
+  }
+ }
+
+ &__link{
+font-weight: 400;
+font-size: 14px;
+line-height: 150%;
+text-decoration: underline;
+text-decoration-skip-ink: none;
+color: var(--color-scheme-1-text);
+margin-bottom: 64px;
+ }
+
+ &__image{
+margin-top: 24px;
+height: 516px;
+ }
+}
